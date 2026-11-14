@@ -200,7 +200,7 @@
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.8,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 2.0,
           "td_on_pad_in_zone": false,
@@ -211,18 +211,18 @@
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.8,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 2.0,
           "td_on_pad_in_zone": false,
           "td_target_name": "td_rect_shape",
-          "td_width_to_size_filter_ratio": 1.0
+          "td_width_to_size_filter_ratio": 0.9
         },
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.8,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 2.0,
           "td_on_pad_in_zone": false,
@@ -275,7 +275,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "r0.1.0"
+      "sch_revision": "r${SEMVER}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -742,7 +742,7 @@
         "uuid": "3db4eb90-e4e1-4733-b3b2-7f2c3f1374f1"
       }
     ],
-    "used_designators": "JP1,C11-12,U6-7,U11",
+    "used_designators": "JP1-3,C11-12,U6-7,U11",
     "variants": []
   },
   "sheets": [
@@ -751,7 +751,13 @@
       "EPSM YMF288 Modular Famicom Horizontal"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "GLOBAL_COMPANY": "Copyright © 2022-2026 Persune",
+    "GLOBAL_REM1": "EPSM Copyright © 2021-2026 Perkka",
+    "GLOBAL_REM2": "Some pinouts subject to change over time for ease of layout",
+    "GLOBAL_TITLE": "EPSM-FC Horizontal Modular Address/Audio",
+    "SEMVER": "0.1.0"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0
