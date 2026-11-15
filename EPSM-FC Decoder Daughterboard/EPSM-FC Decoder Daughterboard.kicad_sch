@@ -15908,8 +15908,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E_A1"
 			(at 109.22 36.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17996,8 +17997,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E_CE3"
 			(at 109.22 31.75 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19513,8 +19515,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E_A0"
 			(at 109.22 34.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21251,8 +21254,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E_~{CE1}"
 			(at 109.22 26.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22397,8 +22401,9 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "E_~{CE2}"
 			(at 109.22 29.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
