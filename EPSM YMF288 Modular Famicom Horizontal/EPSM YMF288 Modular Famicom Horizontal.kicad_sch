@@ -11848,7 +11848,7 @@
 		(uuid "55fde283-9cb9-4e98-9fbe-707f21bdda21")
 	)
 	(label "EPSM_SND_L"
-		(at 238.76 93.98 180)
+		(at 238.76 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12208,7 +12208,7 @@
 		(uuid "787cf8f6-6bb2-46a8-9610-f0e1ff2887fd")
 	)
 	(label "EPSM_SND_R"
-		(at 238.76 88.9 180)
+		(at 238.76 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13899,7 +13899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EPSM YMF288 Modular Famicom Horizontal:FC_CONN_F"
+		(property "Footprint" "EPSM-FC Shared Footprints:FC_CONN_F"
 			(at 31.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14727,7 +14727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EPSM YMF288 Modular Famicom Horizontal:HVC-ETROM-01"
+		(property "Footprint" "EPSM-FC Shared Footprints:HVC-ETROM-01"
 			(at 69.85 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15243,6 +15243,166 @@
 			(project "EPSM YMF288 Modular Famicom Horizontal"
 				(path "/3db4eb90-e4e1-4733-b3b2-7f2c3f1374f1"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EPSM-FC Shared Symbols:YMF288")
+		(at 38.1 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c7c589c-a204-4091-a2e8-70d81ce189c9")
+		(property "Reference" "U1"
+			(at 40.2433 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "YMF288"
+			(at 40.2433 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EPSM-FC Shared Footprints:SOP-28_8.4x18.1mm_P1.27mm"
+			(at 38.1 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "023cdf8e-1c33-4afc-a82b-3ce83f3a3bf7")
+		)
+		(pin "21"
+			(uuid "c4f79532-834c-4e1d-a179-2dbba74689e4")
+		)
+		(pin "27"
+			(uuid "252ffc1d-f0a3-4d78-a6f0-d385a9698e5d")
+		)
+		(pin "18"
+			(uuid "a34c276e-8caa-4530-b73e-e6e51945f960")
+		)
+		(pin "1"
+			(uuid "418126b3-10ed-4a87-9771-f72c451168bd")
+		)
+		(pin "15"
+			(uuid "dcd6a16c-5ca7-42d6-94cf-9af8c4c4dd69")
+		)
+		(pin "23"
+			(uuid "9b01f94d-2833-4708-9b3e-06e9585295a0")
+		)
+		(pin "17"
+			(uuid "1d915138-4382-4a8b-9d52-bc8ef5e4727f")
+		)
+		(pin "19"
+			(uuid "dbb586bb-50f3-4102-b5ae-9c6d3f203558")
+		)
+		(pin "12"
+			(uuid "ac904213-4f2e-49aa-b32f-071a90d0b345")
+		)
+		(pin "28"
+			(uuid "8fa7b795-b06d-479c-a743-76f039e03bce")
+		)
+		(pin "16"
+			(uuid "3158cb75-4637-4d00-8c4f-d3387331cc7a")
+		)
+		(pin "11"
+			(uuid "c17ecc1f-9449-4f92-b7f2-bf472401c0e1")
+		)
+		(pin "7"
+			(uuid "429d503c-811b-4387-ac6b-df15d7bed1ae")
+		)
+		(pin "9"
+			(uuid "373c3c55-49e8-46c0-82ad-f9df80ac8ff2")
+		)
+		(pin "22"
+			(uuid "b10d3516-7854-45e1-9479-a439f8078918")
+		)
+		(pin "2"
+			(uuid "ae65da81-03cb-485e-99a8-30d46ab65e1a")
+		)
+		(pin "26"
+			(uuid "5a180eb3-160a-4eaf-92d4-852e97e7a033")
+		)
+		(pin "5"
+			(uuid "715a2f44-6107-4c22-baaf-30f0c78d90fe")
+		)
+		(pin "25"
+			(uuid "c8376658-8e35-4b96-872e-0628ddf351d8")
+		)
+		(pin "6"
+			(uuid "65e8ac33-a146-4bbd-a860-9605d9b5c260")
+		)
+		(pin "8"
+			(uuid "41cebe1d-e8d7-4664-803a-b04d749dea7b")
+		)
+		(pin "13"
+			(uuid "3efd5bc9-0168-432f-8ff9-50ae1158319e")
+		)
+		(pin "24"
+			(uuid "ecf0c444-2746-4222-9ee4-9c80daac5527")
+		)
+		(pin "10"
+			(uuid "d62260e1-2234-4112-b55f-04b0f8afef7f")
+		)
+		(pin "4"
+			(uuid "da159a55-faf3-4ebd-bf4e-9f75d939b9b1")
+		)
+		(pin "3"
+			(uuid "4ad83b6c-1623-4fc0-99c1-08a0147e1516")
+		)
+		(pin "20"
+			(uuid "336e6f41-55ab-43a1-be1b-416b65b688f3")
+		)
+		(instances
+			(project "EPSM YMF288 Modular Famicom Horizontal"
+				(path "/3db4eb90-e4e1-4733-b3b2-7f2c3f1374f1"
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -16558,165 +16718,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EPSM-FC Shared Symbols:YMF288")
-		(at 38.1 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bbcd0966-2f9e-43d3-b0c2-f151a02e6d07")
-		(property "Reference" "U1"
-			(at 39.37 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "YMF288"
-			(at 39.37 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "EPSM YMF288 Modular Famicom Horizontal:SOP-28_8.4x18.1mm_P1.27mm"
-			(at 38.1 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 38.1 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "15"
-			(uuid "49d3b744-7dfb-440d-8cb9-9427f214302a")
-		)
-		(pin "21"
-			(uuid "b21eacb5-4e9b-4144-bb23-410e604ef8e4")
-		)
-		(pin "16"
-			(uuid "c332415a-4811-4669-a53c-35e68c213ca4")
-		)
-		(pin "6"
-			(uuid "ff3d29ca-8eb4-4970-8444-28ec01f92816")
-		)
-		(pin "25"
-			(uuid "3d78e005-4c9e-41e2-9a73-4ddd0687bf73")
-		)
-		(pin "13"
-			(uuid "9c64cf8e-dd4a-481a-aef2-f3b74d944bd3")
-		)
-		(pin "27"
-			(uuid "7286e743-025d-4802-b783-e9cd507ee671")
-		)
-		(pin "8"
-			(uuid "793cc2e9-45d0-45ee-a1e2-487fcf9658f2")
-		)
-		(pin "4"
-			(uuid "279ce328-d056-4ca3-9997-67abc217de3c")
-		)
-		(pin "14"
-			(uuid "ff72e478-e328-4578-8960-154595561741")
-		)
-		(pin "3"
-			(uuid "147e7597-7a90-4ab7-8b30-72750b1b7894")
-		)
-		(pin "1"
-			(uuid "b9f6452d-0446-4456-b31a-740b15f3b2ec")
-		)
-		(pin "2"
-			(uuid "06f921b8-9d99-4c51-ae8e-3be2be40dde3")
-		)
-		(pin "9"
-			(uuid "b46e3fed-0ab7-477f-b400-4c144dd925ee")
-		)
-		(pin "28"
-			(uuid "184e9c95-6c17-46c4-8b2d-6d213cbeefac")
-		)
-		(pin "7"
-			(uuid "38d7f45d-e7b0-4075-837e-b1ce9b2b91f9")
-		)
-		(pin "5"
-			(uuid "f2384a76-ff18-490a-a5d1-b4c5e625cb26")
-		)
-		(pin "12"
-			(uuid "575954e5-d603-45aa-8c2e-198cbc076fdb")
-		)
-		(pin "23"
-			(uuid "223fbdb3-08c4-4169-8d43-417af2551a8e")
-		)
-		(pin "10"
-			(uuid "98ecfbd8-2768-403e-92fe-8fa22607741c")
-		)
-		(pin "24"
-			(uuid "33f1206c-440c-45c1-b1fc-1b487bfad1b8")
-		)
-		(pin "20"
-			(uuid "b9b1e5d3-0622-46f3-addd-60b23d5cd6c9")
-		)
-		(pin "19"
-			(uuid "ee44e072-6fa8-4c7e-86f0-c2dce0a27733")
-		)
-		(pin "18"
-			(uuid "4b74078e-449d-452c-bf59-0fc7954572b0")
-		)
-		(pin "17"
-			(uuid "bcb41762-7ec3-4f63-a9cd-8147a4a610d5")
-		)
-		(pin "11"
-			(uuid "31e11128-c53d-44cb-b72d-25927f756d3e")
-		)
-		(pin "26"
-			(uuid "c9d27545-dd55-4438-80e0-dedbe64e5315")
-		)
-		(pin "22"
-			(uuid "f544e427-fe98-44a7-8d42-34ae16df138e")
-		)
-		(instances
-			(project "EPSM YMF288 Modular Famicom Horizontal"
-				(path "/3db4eb90-e4e1-4733-b3b2-7f2c3f1374f1"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x15_Odd_Even")
 		(at 259.08 40.64 0)
 		(unit 1)
@@ -16996,7 +16997,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EPSM YMF288 Modular Famicom Horizontal:Jack_3.5mm_PJ311_Horizontal"
+		(property "Footprint" "EPSM-FC Shared Footprints:Jack_3.5mm_PJ311_Horizontal"
 			(at 262.89 83.82 0)
 			(hide yes)
 			(show_name no)
