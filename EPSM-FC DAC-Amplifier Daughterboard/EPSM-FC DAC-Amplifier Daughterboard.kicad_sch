@@ -2431,49 +2431,49 @@
 		)
 	)
 	(junction
-		(at 129.54 73.66)
+		(at 127 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a778061-0b8e-4097-8bed-feb33c26a00a")
 	)
 	(junction
-		(at 99.06 71.12)
+		(at 96.52 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5115e3c4-1880-41a8-9a3c-ed31671f2b0e")
 	)
 	(junction
-		(at 114.3 38.1)
+		(at 111.76 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5290b5b1-c20b-4d23-a2ad-4256bc709504")
 	)
 	(junction
-		(at 129.54 30.48)
+		(at 127 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d246e38-1567-43ea-acae-f619177434da")
 	)
 	(junction
-		(at 106.68 27.94)
+		(at 104.14 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "723e9945-c6a7-495e-9899-cfb006b1a710")
 	)
 	(junction
-		(at 99.06 27.94)
+		(at 96.52 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79edf73d-a8b6-40b7-9df7-52edd824ee19")
 	)
 	(junction
-		(at 106.68 71.12)
+		(at 104.14 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d1e8a4e-2a3c-4a7e-a182-5df79894dd46")
 	)
 	(junction
-		(at 114.3 81.28)
+		(at 111.76 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0758bb7-e050-4af9-9b08-08033926aa65")
@@ -2490,7 +2490,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 71.12) (xy 114.3 71.12)
+			(xy 104.14 27.94) (xy 111.76 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2500,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 76.2) (xy 114.3 81.28)
+			(xy 111.76 33.02) (xy 111.76 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2600,7 +2600,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 76.2) (xy 91.44 76.2)
+			(xy 78.74 33.02) (xy 88.9 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2620,7 +2620,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 38.1) (xy 129.54 30.48)
+			(xy 127 81.28) (xy 127 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2630,7 +2630,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 78.74) (xy 106.68 83.82)
+			(xy 104.14 35.56) (xy 104.14 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2640,7 +2640,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 33.02) (xy 91.44 33.02)
+			(xy 78.74 76.2) (xy 88.9 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2660,7 +2660,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 15.24) (xy 106.68 20.32)
+			(xy 104.14 58.42) (xy 104.14 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2720,7 +2720,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 81.28) (xy 118.11 81.28)
+			(xy 111.76 38.1) (xy 115.57 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2730,7 +2730,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 81.28) (xy 129.54 73.66)
+			(xy 127 38.1) (xy 127 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2750,7 +2750,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 73.66) (xy 144.78 73.66)
+			(xy 154.94 30.48) (xy 142.24 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2760,7 +2760,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 81.28) (xy 129.54 81.28)
+			(xy 123.19 38.1) (xy 127 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2780,7 +2780,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 53.34) (xy 114.3 58.42)
+			(xy 111.76 96.52) (xy 111.76 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2820,7 +2820,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 58.42) (xy 106.68 63.5)
+			(xy 104.14 15.24) (xy 104.14 20.32)
 		)
 		(stroke
 			(width 0)
@@ -2830,7 +2830,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 27.94) (xy 91.44 27.94)
+			(xy 78.74 71.12) (xy 88.9 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2870,7 +2870,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 99.06 71.12)
+			(xy 96.52 33.02) (xy 96.52 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2900,7 +2900,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 30.48) (xy 144.78 30.48)
+			(xy 154.94 73.66) (xy 142.24 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2910,7 +2910,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 27.94) (xy 114.3 27.94)
+			(xy 104.14 71.12) (xy 111.76 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2950,7 +2950,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 96.52) (xy 114.3 101.6)
+			(xy 111.76 53.34) (xy 111.76 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2980,7 +2980,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 33.02) (xy 99.06 27.94)
+			(xy 96.52 76.2) (xy 96.52 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2990,7 +2990,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 71.12) (xy 91.44 71.12)
+			(xy 78.74 27.94) (xy 88.9 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3020,7 +3020,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 38.1) (xy 129.54 38.1)
+			(xy 123.19 81.28) (xy 127 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3050,7 +3050,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 38.1) (xy 118.11 38.1)
+			(xy 111.76 81.28) (xy 115.57 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3060,7 +3060,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 35.56) (xy 106.68 40.64)
+			(xy 104.14 78.74) (xy 104.14 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3070,7 +3070,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 33.02) (xy 114.3 38.1)
+			(xy 111.76 76.2) (xy 111.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3079,7 +3079,7 @@
 		(uuid "fe5baee0-9353-4a1e-936d-1e7507fabcfb")
 	)
 	(label "GND"
-		(at 106.68 40.64 90)
+		(at 104.14 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3089,7 +3089,7 @@
 		(uuid "0212286d-15af-462f-93f1-7a4909f2e95e")
 	)
 	(label "GND"
-		(at 106.68 83.82 90)
+		(at 104.14 40.64 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3119,7 +3119,7 @@
 		(uuid "14d0662e-a111-4fe5-b333-868c3ffeda83")
 	)
 	(label "GND"
-		(at 114.3 58.42 90)
+		(at 111.76 101.6 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3149,7 +3149,7 @@
 		(uuid "172d197d-ace5-4f39-96bc-46a614f81ac5")
 	)
 	(label "VCC"
-		(at 106.68 58.42 270)
+		(at 104.14 15.24 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3159,7 +3159,7 @@
 		(uuid "1d88a349-df77-42a4-ac11-cb5487e30efd")
 	)
 	(label "GND"
-		(at 114.3 101.6 90)
+		(at 111.76 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3189,7 +3189,7 @@
 		(uuid "2516efad-63ce-45fc-b3d8-af79f74aa58d")
 	)
 	(label "EPSM_SND_R"
-		(at 157.48 73.66 180)
+		(at 154.94 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3299,7 +3299,7 @@
 		(uuid "8abaf4d5-46b2-4879-970f-50bf40696a17")
 	)
 	(label "VCC"
-		(at 106.68 15.24 270)
+		(at 104.14 58.42 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3309,7 +3309,7 @@
 		(uuid "9563aab1-43a2-49e4-959a-9611dd061651")
 	)
 	(label "YM_SND_L"
-		(at 81.28 71.12 0)
+		(at 78.74 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3369,7 +3369,7 @@
 		(uuid "af69931e-8c30-458c-8cc9-7c3ce7b747e4")
 	)
 	(label "AUD_RF_MIX"
-		(at 81.28 76.2 0)
+		(at 78.74 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3409,7 +3409,7 @@
 		(uuid "d3b8224e-4a58-4423-888a-cc170c2a8fc1")
 	)
 	(label "EPSM_SND_L"
-		(at 157.48 30.48 180)
+		(at 154.94 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3439,7 +3439,7 @@
 		(uuid "e2bf6c00-e63e-4248-8fd8-dc9812a51dc0")
 	)
 	(label "AUD_RF_MIX"
-		(at 81.28 33.02 0)
+		(at 78.74 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3449,7 +3449,7 @@
 		(uuid "ec5a6386-d8c6-4556-8b86-5b6d22f9bc74")
 	)
 	(label "YM_SND_R"
-		(at 81.28 27.94 0)
+		(at 78.74 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3510,7 +3510,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 140.97 73.66 90)
+		(at 138.43 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3519,8 +3519,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "162cb897-08bc-4419-b7ef-32f6554cdb62")
-		(property "Reference" "R15"
-			(at 140.97 71.12 90)
+		(property "Reference" "R14"
+			(at 138.43 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3530,7 +3530,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 140.97 76.2 90)
+			(at 138.43 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3540,7 +3540,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 140.97 75.438 90)
+			(at 138.43 32.258 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3551,7 +3551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 73.66 0)
+			(at 138.43 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,7 +3562,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 140.97 73.66 0)
+			(at 138.43 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3581,7 +3581,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R15")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3718,7 +3718,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 49.53 180)
+		(at 111.76 92.71 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3727,8 +3727,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b6a9065-0d38-451e-8ef9-f50418cb2dc4")
-		(property "Reference" "C5"
-			(at 116.84 48.26 0)
+		(property "Reference" "C6"
+			(at 114.3 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3739,7 +3739,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 116.84 50.8 0)
+			(at 114.3 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3750,7 +3750,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 113.3348 45.72 0)
+			(at 110.7948 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +3761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 49.53 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +3772,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 49.53 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3791,7 +3791,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C5")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -3799,7 +3799,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 31.75 0)
+		(at 104.14 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3808,8 +3808,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28c5a4e1-d673-4a88-91b7-1ec84854e045")
-		(property "Reference" "R7"
-			(at 107.95 30.48 0)
+		(property "Reference" "R9"
+			(at 105.41 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3820,7 +3820,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 107.95 33.02 0)
+			(at 105.41 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3831,7 +3831,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 104.902 31.75 90)
+			(at 102.362 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3842,7 +3842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 31.75 0)
+			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3853,7 +3853,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 31.75 0)
+			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3872,7 +3872,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -3880,7 +3880,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 41.91 180)
+		(at 111.76 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3889,8 +3889,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a3777c8-8b26-40ca-93fd-f0004fe91aa9")
-		(property "Reference" "R10"
-			(at 115.57 40.64 0)
+		(property "Reference" "R11"
+			(at 113.03 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3901,7 +3901,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 115.57 43.18 0)
+			(at 113.03 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3912,7 +3912,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 116.078 41.91 90)
+			(at 113.538 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3923,7 +3923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 41.91 0)
+			(at 111.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3934,7 +3934,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 41.91 0)
+			(at 111.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3953,7 +3953,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -3961,7 +3961,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 102.87 27.94 270)
+		(at 100.33 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3970,8 +3970,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3004f184-f452-4adc-a2b7-2db3561b84c8")
-		(property "Reference" "C3"
-			(at 102.87 24.13 90)
+		(property "Reference" "C4"
+			(at 100.33 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3981,7 +3981,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 102.87 31.75 90)
+			(at 100.33 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3991,7 +3991,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 99.06 28.9052 0)
+			(at 96.52 72.0852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4002,7 +4002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 27.94 0)
+			(at 100.33 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4013,7 +4013,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 27.94 0)
+			(at 100.33 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4032,7 +4032,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -4040,7 +4040,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 74.93 0)
+		(at 104.14 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4049,8 +4049,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3057cbc9-63ae-4a25-a032-330eb11e386e")
-		(property "Reference" "R9"
-			(at 107.95 73.66 0)
+		(property "Reference" "R7"
+			(at 105.41 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4061,7 +4061,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 107.95 76.2 0)
+			(at 105.41 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4072,7 +4072,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 104.902 74.93 90)
+			(at 102.362 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +4083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 74.93 0)
+			(at 104.14 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4094,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 74.93 0)
+			(at 104.14 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4113,7 +4113,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4121,7 +4121,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 27.94 90)
+		(at 92.71 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4131,7 +4131,7 @@
 		(dnp no)
 		(uuid "34497adc-8943-4105-8d06-b167182540a6")
 		(property "Reference" "R4"
-			(at 95.25 25.4 90)
+			(at 92.71 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4141,7 +4141,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 95.25 27.94 90)
+			(at 92.71 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4151,7 +4151,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 95.25 29.718 90)
+			(at 92.71 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4162,7 +4162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 27.94 0)
+			(at 92.71 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4173,7 +4173,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 27.94 0)
+			(at 92.71 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4594,7 +4594,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 33.02 90)
+		(at 92.71 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4604,7 +4604,7 @@
 		(dnp no)
 		(uuid "5568f2f2-3cc8-431c-8a09-231065bec264")
 		(property "Reference" "R5"
-			(at 95.25 35.56 90)
+			(at 92.71 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4614,7 +4614,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 95.25 33.02 90)
+			(at 92.71 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4624,7 +4624,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 95.25 34.798 90)
+			(at 92.71 77.978 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4635,7 +4635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 33.02 0)
+			(at 92.71 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4646,7 +4646,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 33.02 0)
+			(at 92.71 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4673,7 +4673,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 24.13 0)
+		(at 104.14 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4682,8 +4682,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62181c5d-270e-4ad9-8c41-4b7dcb27f03a")
-		(property "Reference" "R6"
-			(at 107.95 22.86 0)
+		(property "Reference" "R8"
+			(at 105.41 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4694,7 +4694,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 107.95 25.4 0)
+			(at 105.41 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4705,7 +4705,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 104.902 24.13 90)
+			(at 102.362 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4716,7 +4716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 24.13 0)
+			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4727,7 +4727,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 24.13 0)
+			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4746,7 +4746,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -4833,7 +4833,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 71.12 90)
+		(at 92.71 27.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4843,7 +4843,7 @@
 		(dnp no)
 		(uuid "6b565202-777d-47ce-96c3-a4afee942846")
 		(property "Reference" "R2"
-			(at 95.25 68.58 90)
+			(at 92.71 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4853,7 +4853,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 95.25 71.12 90)
+			(at 92.71 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4863,7 +4863,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 95.25 72.898 90)
+			(at 92.71 29.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4874,7 +4874,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 71.12 0)
+			(at 92.71 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,7 +4885,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 71.12 0)
+			(at 92.71 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4912,7 +4912,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 133.35 73.66 90)
+		(at 130.81 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4921,8 +4921,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "733c3d3a-d961-474f-ae4f-d7bd2fd04461")
-		(property "Reference" "C8"
-			(at 133.35 69.85 90)
+		(property "Reference" "C7"
+			(at 130.81 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4932,7 +4932,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 133.35 77.47 90)
+			(at 130.81 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4942,7 +4942,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
-			(at 137.16 72.6948 0)
+			(at 134.62 29.5148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4953,7 +4953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 73.66 0)
+			(at 130.81 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4964,7 +4964,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 133.35 73.66 0)
+			(at 130.81 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4983,7 +4983,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -4991,7 +4991,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 140.97 30.48 90)
+		(at 138.43 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5000,8 +5000,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84211638-d490-44d5-93b9-6722b34f9382")
-		(property "Reference" "R14"
-			(at 140.97 27.94 90)
+		(property "Reference" "R15"
+			(at 138.43 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5011,7 +5011,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 140.97 33.02 90)
+			(at 138.43 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5021,7 +5021,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 140.97 32.258 90)
+			(at 138.43 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,7 +5032,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 30.48 0)
+			(at 138.43 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5043,7 +5043,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 140.97 30.48 0)
+			(at 138.43 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5062,7 +5062,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -5259,7 +5259,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 92.71 180)
+		(at 111.76 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5268,8 +5268,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2a1a916-e69e-42b8-9658-fb284243fbbd")
-		(property "Reference" "C6"
-			(at 116.84 91.44 0)
+		(property "Reference" "C5"
+			(at 114.3 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5280,7 +5280,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 116.84 93.98 0)
+			(at 114.3 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5291,7 +5291,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 113.3348 88.9 0)
+			(at 110.7948 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,7 +5302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 92.71 0)
+			(at 111.76 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5313,7 +5313,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 92.71 0)
+			(at 111.76 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,7 +5332,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C6")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5340,7 +5340,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 121.92 81.28 90)
+		(at 119.38 38.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5349,8 +5349,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5da34d6-1902-4f5d-a266-c4ddb23e5573")
-		(property "Reference" "R13"
-			(at 121.92 78.74 90)
+		(property "Reference" "R12"
+			(at 119.38 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5360,7 +5360,7 @@
 			)
 		)
 		(property "Value" "27K"
-			(at 123.19 83.82 90)
+			(at 120.65 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5370,7 +5370,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 121.92 83.058 90)
+			(at 119.38 39.878 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 81.28 0)
+			(at 119.38 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5392,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 121.92 81.28 0)
+			(at 119.38 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5411,7 +5411,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R13")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5419,7 +5419,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 133.35 30.48 90)
+		(at 130.81 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5428,8 +5428,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8551ee9-60be-41fe-935c-378aa15f1cff")
-		(property "Reference" "C7"
-			(at 133.35 26.67 90)
+		(property "Reference" "C8"
+			(at 130.81 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5439,7 +5439,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 133.35 34.29 90)
+			(at 130.81 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5449,7 +5449,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
-			(at 137.16 29.5148 0)
+			(at 134.62 72.6948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5460,7 +5460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 30.48 0)
+			(at 130.81 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,7 +5471,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 133.35 30.48 0)
+			(at 130.81 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +5490,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C7")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5658,7 +5658,7 @@
 	)
 	(symbol
 		(lib_id "Device:Opamp_Dual")
-		(at 121.92 73.66 0)
+		(at 119.38 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5668,7 +5668,7 @@
 		(dnp no)
 		(uuid "bcc1d01f-8468-49d5-98c3-9394e88ed9c4")
 		(property "Reference" "U2"
-			(at 123.19 68.58 0)
+			(at 120.65 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5679,7 +5679,7 @@
 			)
 		)
 		(property "Value" "TL972"
-			(at 123.19 71.12 0)
+			(at 120.65 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5690,7 +5690,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5701,7 +5701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5712,7 +5712,7 @@
 			)
 		)
 		(property "Description" "Dual operational amplifier"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5723,7 +5723,7 @@
 			)
 		)
 		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +5734,7 @@
 			)
 		)
 		(property "Sim.Name" "kicad_builtin_opamp_dual"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5745,7 +5745,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5756,7 +5756,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5767,7 +5767,7 @@
 			)
 		)
 		(property "LCSC" "C46127"
-			(at 121.92 73.66 0)
+			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5812,7 +5812,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 102.87 71.12 270)
+		(at 100.33 27.94 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5821,8 +5821,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf0ae8ce-f905-40b9-8fdc-02e4fca53424")
-		(property "Reference" "C4"
-			(at 102.87 67.31 90)
+		(property "Reference" "C3"
+			(at 100.33 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5832,7 +5832,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 102.87 74.93 90)
+			(at 100.33 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5842,7 +5842,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 99.06 72.0852 0)
+			(at 96.52 28.9052 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 71.12 0)
+			(at 100.33 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5864,7 +5864,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 71.12 0)
+			(at 100.33 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,7 +5883,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5891,7 +5891,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 85.09 180)
+		(at 111.76 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5900,8 +5900,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c501f48f-a916-4f7d-9fe6-936cd5866e31")
-		(property "Reference" "R11"
-			(at 115.57 83.82 0)
+		(property "Reference" "R10"
+			(at 113.03 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5912,7 +5912,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 115.57 86.36 0)
+			(at 113.03 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5923,7 +5923,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 116.078 85.09 90)
+			(at 113.538 41.91 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5934,7 +5934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 85.09 0)
+			(at 111.76 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5945,7 +5945,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 85.09 0)
+			(at 111.76 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5964,7 +5964,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R11")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -6053,7 +6053,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 67.31 0)
+		(at 104.14 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6062,8 +6062,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e32d224f-823b-4e48-8904-e4d936ab7a58")
-		(property "Reference" "R8"
-			(at 107.95 66.04 0)
+		(property "Reference" "R6"
+			(at 105.41 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6074,7 +6074,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 107.95 68.58 0)
+			(at 105.41 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6085,7 +6085,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 104.902 67.31 90)
+			(at 102.362 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6096,7 +6096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 67.31 0)
+			(at 104.14 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6107,7 +6107,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 106.68 67.31 0)
+			(at 104.14 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6126,7 +6126,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6213,7 +6213,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 121.92 38.1 90)
+		(at 119.38 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6222,8 +6222,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e67e9c87-b03d-47fc-9dcf-59e1d9207140")
-		(property "Reference" "R12"
-			(at 121.92 35.56 90)
+		(property "Reference" "R13"
+			(at 119.38 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6233,7 +6233,7 @@
 			)
 		)
 		(property "Value" "27K"
-			(at 121.92 40.64 90)
+			(at 119.38 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6243,7 +6243,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 121.92 39.878 90)
+			(at 119.38 83.058 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,7 +6254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 38.1 0)
+			(at 119.38 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6265,7 +6265,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 121.92 38.1 0)
+			(at 119.38 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6284,7 +6284,7 @@
 		(instances
 			(project "EPSM-FC DAC-Amplifier Daughterboard"
 				(path "/15542cf1-aaa9-4f48-9e05-4e100378ab6c"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -6465,7 +6465,7 @@
 	)
 	(symbol
 		(lib_id "Device:Opamp_Dual")
-		(at 121.92 30.48 0)
+		(at 119.38 73.66 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6475,7 +6475,7 @@
 		(dnp no)
 		(uuid "eb04ef1d-0205-4023-9932-7c294ccac0c6")
 		(property "Reference" "U2"
-			(at 124.46 25.4 0)
+			(at 121.92 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6486,7 +6486,7 @@
 			)
 		)
 		(property "Value" "TL972"
-			(at 124.46 27.94 0)
+			(at 121.92 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6497,7 +6497,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6508,7 +6508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6519,7 +6519,7 @@
 			)
 		)
 		(property "Description" "Dual operational amplifier"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6530,7 +6530,7 @@
 			)
 		)
 		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6541,7 @@
 			)
 		)
 		(property "Sim.Name" "kicad_builtin_opamp_dual"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,7 +6552,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6563,7 +6563,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,7 +6574,7 @@
 			)
 		)
 		(property "LCSC" "C46127"
-			(at 121.92 30.48 0)
+			(at 119.38 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6619,7 +6619,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 76.2 90)
+		(at 92.71 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6629,7 +6629,7 @@
 		(dnp no)
 		(uuid "f057fd7b-1917-47f8-bccf-d2f302aa07d8")
 		(property "Reference" "R3"
-			(at 95.25 78.74 90)
+			(at 92.71 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6639,7 +6639,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 95.25 76.2 90)
+			(at 92.71 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6649,7 +6649,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 95.25 77.978 90)
+			(at 92.71 34.798 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 76.2 0)
+			(at 92.71 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6671,7 +6671,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 76.2 0)
+			(at 92.71 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
